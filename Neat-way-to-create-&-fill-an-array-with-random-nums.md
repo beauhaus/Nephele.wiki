@@ -1,3 +1,5 @@
+[Perf Benchmark](http://jsben.ch/HHo3Q)
+
 ## ES6
 `Array.from({ length: 1700 }, () => Math.random());`
 ## ES5 (one single call to Math.random())
